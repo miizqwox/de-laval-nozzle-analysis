@@ -30,7 +30,7 @@ The numerical work uses Python, NumPy, SciPy, and Matplotlib. The CAD geometries
 | Material | File |
 | --- | --- |
 | Executable analysis notebook | [De_Laval_Nozzle_Research.ipynb](De_Laval_Nozzle_Research.ipynb) |
-| Research report | [Research_Report.docx](Research_Report.docx) |
+| Research report | [View PDF](Research_Report.pdf) · [Word document](Research_Report.docx) |
 | Thrust comparison graph | [Thrust_vs_Ambient_Pressure.png](Thrust_vs_Ambient_Pressure.png) |
 | Expansion-regime graph (AR = 4) | [Expansion_Regimes_AR4.png](Expansion_Regimes_AR4.png) |
 | CAD model, AR = 2 | [CAD_AR2.png](CAD_AR2.png) |
