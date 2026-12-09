@@ -30,7 +30,7 @@ The numerical work uses Python, NumPy, SciPy, and Matplotlib. The CAD geometries
 | Material | File |
 | --- | --- |
 | Executable analysis notebook | [De_Laval_Nozzle_Research.ipynb](De_Laval_Nozzle_Research.ipynb) |
-| Research report (draft) | [Research_Report.pdf](Research_Report.pdf) |
+| Research report | [Research_Report.docx](Research_Report.docx) |
 | Thrust comparison graph | [Thrust_vs_Ambient_Pressure.png](Thrust_vs_Ambient_Pressure.png) |
 | Expansion-regime graph (AR = 4) | [Expansion_Regimes_AR4.png](Expansion_Regimes_AR4.png) |
 | CAD model, AR = 2 | [CAD_AR2.png](CAD_AR2.png) |
@@ -53,7 +53,7 @@ The numerical work uses Python, NumPy, SciPy, and Matplotlib. The CAD geometries
 
 This is an **idealized analytical model**, not an experiment or CFD study. It does not account for viscous losses, shock structures, boundary layers, or flow separation. Chamber conditions and gas properties are assumed rather than measured. The CAD geometries illustrate changes in nozzle shape; they do not validate fluid-flow performance.
 
-**Publication status:** The research report and preliminary engineering drawing are shared as drafts and should be checked against the original CAD and calculations before submission to a university.
+**Publication status:** The engineering drawing is preliminary and should be checked against the original CAD before submission to a university.
 
 ## References
 
